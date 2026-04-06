@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Admin Security -->
+<script>
+if(localStorage.getItem("adminLoggedIn") !== "true"){
+window.location.href = "login.html";
+}
+</script>
+
+<h2>Admin Queue Control</h2>
+
+<button onclick="nextQueue()">Next Student</button>
+
+<h3>Current Queue:</h3>
+<p id="adminQueue">0</p>
+
+
+<!-- Student Table -->
+<h4>Registered Students</h4>
+
+<table id="studentTable">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Course</th>
+            <th>Queue Number</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody id="tableBody">
+        <!-- JavaScript will populate rows here -->
+    </tbody>
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+ 

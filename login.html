@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Login - MALAHSCI SmartQueue</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="login-box">
+
+<h2>Admin Login</h2>
+
+<input type="text" id="username" placeholder="Enter Username">
+<input type="password" id="password" placeholder="Enter Password">
+
+<button onclick="login()">Login</button>
+
+<p id="error"></p>
+
+</div>
+
+<script>
+
+function login(){
+
+let user = document.getElementById("username").value;
+let pass = document.getElementById("password").value;
+
+if(user === "Admin" && pass === "1234"){
+
+localStorage.setItem("adminLoggedIn","true");
+window.location.href = "admin.html";
+
+}
+
+else{
+
+document.getElementById("error").innerText = "Invalid Username or Password";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
